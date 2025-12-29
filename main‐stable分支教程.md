@@ -5,7 +5,11 @@ bash <(curl -Ls https://raw.githubusercontent.com/xkatld/lxdapi-web-server/refs/
 ~~~
 #### 安装LXDAPI
 ~~~
-bash <(curl -Ls https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main-stable/install/lxdapi.sh) -v v1.0.7
+bash <(curl -Ls https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main-stable/install/lxdapi.sh) -v v1.1.0
+~~~
+#### 安装LXDWEB
+~~~
+bash <(curl -Ls https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main-stable/install/lxdapi.sh) -v v1.1.0
 ~~~
 #### 镜像安装脚本
 ~~~
