@@ -5,26 +5,7 @@
 - 如没有最新系统可以使用DD脚本[reinstall](https://github.com/bin456789/reinstall)重装纯净镜像
 - [【完整部署流程视频-v1.0.2】 ](https://www.bilibili.com/video/BV1NYs8zzEyx/?share_source=copy_web&vd_source=9192f4d25f42c5ef27ebc3fea5de9588)
 
-[一、安装LXD](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%B8%80%E3%80%81%E5%AE%89%E8%A3%85LXD)
-
-安装脚本
-~~~
-bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/install/lxd.sh)
-~~~
-
-[二、安装或构建镜像](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%BA%8C%E3%80%81%E5%AE%89%E8%A3%85%E6%88%96%E6%9E%84%E5%BB%BA%E9%95%9C%E5%83%8F)
-
-安装脚本
-~~~
-bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/install/lxdimages.sh)
-~~~
-
-[三、安装GO后端](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%B8%89%E3%80%81%E5%AE%89%E8%A3%85GO%E5%90%8E%E7%AB%AF)
-
-安装脚本
-~~~
-bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/install/lxdapi.sh) -v v1.0.6
-~~~
+[main‐stable分支教程](https://github.com/xkatld/zjmf-lxd-server/wiki/main%E2%80%90stable%E5%88%86%E6%94%AF%E6%95%99%E7%A8%8B)
 
 [四、配置魔方插件](https://github.com/xkatld/zjmf-lxd-server/wiki/%E5%9B%9B%E3%80%81%E9%85%8D%E7%BD%AE%E9%AD%94%E6%96%B9%E6%8F%92%E4%BB%B6)
 
